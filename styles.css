@@ -1,0 +1,91 @@
+/* Importar a fonte retrô */
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+
+body {
+    color: #f5deb3;
+    background: #1e1a16;
+    margin: 0;
+    font-family: 'Special Elite', monospace;
+    margin-bottom: 100px;
+}
+
+/* CABEÇALHO */
+header {
+    border-bottom: 2px solid #d4af37;
+    padding: 20px;
+    font-size: 36px;
+    color: #d4af37;
+    background-color: #2b2118;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* CHAMADA PRINCIPAL */
+.chamada {
+    background: #3e2c1c;
+    padding: 80px 20px;
+    text-align: center;
+    color: #f5deb3;
+    border-top: 3px solid #d4af37;
+    border-bottom: 3px solid #d4af37;
+}
+
+.chamada-texto {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 48px;
+    color: #f5deb3;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 22px;
+    color: #e0cfa9;
+    line-height: 1.6;
+}
+
+/* CATEGORIAS */
+.categoria {
+    padding: 0 20px;
+    margin-top: 60px;
+}
+
+.categoria h2 {
+    color: #d4af37;
+    font-size: 28px;
+    border-left: 5px solid #d4af37;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+/* CARROSSEL DE VÍDEOS */
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 10px 0 20px 10px;
+    background-color: #2a211b;
+    scroll-behavior: smooth;
+}
+
+/* ESTILO DAS IMAGENS */
+.categoria-videos img {
+    opacity: 0.7;
+    height: 200px;
+    border: 3px solid #5c4432;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+    cursor: pointer;
+    filter: grayscale(20%);
+}
+
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 3px solid #d4af37;
+    transform: scale(1.03);
+    filter: grayscale(0%);
+}
